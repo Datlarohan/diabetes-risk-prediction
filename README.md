@@ -1,3 +1,5 @@
+# Diabetes Risk Prediction
+
 Predicting diabetes or prediabetes from health survey answers using data analysis and supervised machine learning.
 
 > This is a learning project, not a medical tool.
@@ -85,3 +87,4 @@ To run locally, install the libraries with `pip install -r requirements.txt`.
 - The data is self-reported survey data.
 - Precision is low, so results need confirmation by a medical test.
 - Next steps: better features, probability calibration and a simple web app.
+
